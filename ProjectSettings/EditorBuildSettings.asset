@@ -6,13 +6,13 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 0
-    path: Assets/Scenes/SampleScene.unity
-    guid: 99c9720ab356a0642a771bea13969a05
+    path: Assets/Scenes/Pertemuan09_ARSetup.unity
+    guid: 08802f9f4c3422c47a9cc617e1716cb6
   - enabled: 1
-    path: Assets/Scenes/Pertemuan9_ARsetup.unity
-    guid: 52ad9017829fe8e48a592043e5fd9b37
+    path: Assets/Scenes/Pertemuan12_ARInteraction.unity
+    guid: b89adb1f87a2dfc469319fb01224e852
   m_configObjects:
-    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 4172b63deec76474cb3b9276e8799981, type: 2}
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: db307c4e7ab7a09448595dad67db7bfb, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 6504aa414b60771449a2275692ff5da2, type: 2}
-    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 863cdd7ff61e991479485e496524fb72, type: 2}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 053268cb6f4fee24cbc92d0b986e6192, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: e8cfc08074aa27a4eb46ec98d194b4a4, type: 2}
